@@ -5,3 +5,6 @@
 # automatically ("Pretty URLs"), so no rule is needed for that direction.
 # The _redirects file in this same folder handles the reverse case: anyone
 # landing on a stray /page.html link gets 301'd to the clean canonical URL.
+
+[[plugins]]
+  package = "./netlify/plugins/emg-indexnow"
